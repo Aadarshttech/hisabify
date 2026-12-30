@@ -8,6 +8,13 @@
     "description": "Free expense splitting app for roommates, flatmates, and travel groups. Track shared bills, split rent and groceries fairly, and settle debts with smart debt minimization.",
     "orientation": "portrait-primary",
     "prefer_related_applications": false,
+    "related_applications": [
+        {
+            "platform": "play",
+            "url": "https://play.google.com/store/apps/details?id=com.illuminatitech.hisabify",
+            "id": "com.illuminatitech.hisabify"
+        }
+    ],
     "categories": ["finance", "productivity", "utilities"],
     "lang": "en",
     "dir": "ltr",

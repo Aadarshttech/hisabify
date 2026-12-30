@@ -480,6 +480,17 @@ body {
     max-width: fit-content;
 }
 
+.hero-play-link {
+    text-decoration: none;
+    transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.hero-play-link:hover {
+    transform: translateY(-2px);
+    border-color: rgba(22, 163, 74, 0.45);
+    box-shadow: 0 10px 24px -8px rgba(22, 163, 74, 0.2);
+}
+
 .avatars-img {
     height: 40px;
     width: auto;
@@ -2097,6 +2108,27 @@ body {
 .web-ready-badge:hover {
     border-color: var(--primary-orange);
     box-shadow: 0 12px 30px -4px rgba(234, 88, 12, 0.35);
+}
+
+.play-ready-badge {
+    border-color: rgba(22, 163, 74, 0.4);
+    background: linear-gradient(135deg, #F0FDF4 0%, #FFFFFF 100%);
+}
+
+.play-ready-badge:hover {
+    border-color: #16A34A;
+    box-shadow: 0 12px 30px -4px rgba(22, 163, 74, 0.28);
+}
+
+.coming-soon-badge {
+    opacity: 0.82;
+    cursor: default;
+}
+
+.coming-soon-badge:hover {
+    transform: none;
+    border-color: var(--border-warm);
+    box-shadow: var(--shadow-sm);
 }
 
 .badge-card-top {
@@ -3899,6 +3931,17 @@ body {
 
 .faq-answer strong {
     color: var(--text-headline);
+}
+
+.faq-answer a {
+    color: var(--primary-orange);
+    font-weight: 600;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+.faq-answer a:hover {
+    color: #C2410C;
 }
 
 @keyframes faqFadeIn {

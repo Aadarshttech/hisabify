@@ -7,7 +7,7 @@
     <!-- Hisabify Web App — Main entry point -->
     <url>
         <loc>https://app.hisabify.aadarshapandit.com.np/</loc>
-        <lastmod>2026-10-19</lastmod>
+        <lastmod>2026-12-30</lastmod>
         <changefreq>weekly</changefreq>
         <priority>1.0</priority>
     </url>
@@ -15,7 +15,7 @@
     <!-- Marketing / Landing Page (separate subdomain) -->
     <url>
         <loc>https://hisabify.aadarshapandit.com.np/</loc>
-        <lastmod>2026-10-19</lastmod>
+        <lastmod>2026-12-30</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.9</priority>
     </url>
